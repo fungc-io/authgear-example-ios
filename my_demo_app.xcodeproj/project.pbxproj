@@ -421,7 +421,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -450,7 +450,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-app";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
@@ -467,7 +467,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-appTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/my_demo_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/my_demo_app";
 			};
@@ -485,7 +485,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-appTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/my_demo_app.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/my_demo_app";
 			};
@@ -501,7 +501,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-appUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = my_demo_app;
 			};
@@ -517,7 +517,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "com.example.my-demo-appUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = my_demo_app;
 			};
